@@ -1,0 +1,11 @@
+#表达式
+#Function
+from math import pi
+a=1
+b=max(3,45,67)
+f=max
+c=f(23,45,67)
+def square(v):
+    return v*v
+
+
