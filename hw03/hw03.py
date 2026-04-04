@@ -28,6 +28,11 @@ def num_eights(n):
     True
     """
     "*** YOUR CODE HERE ***"
+    if n==0:
+        return 0
+    if n%10==8:
+        return 1+num_eights(n//10)
+    return num_eights(n//10)
 
 
 def digit_distance(n):
@@ -50,6 +55,12 @@ def digit_distance(n):
     True
     """
     "*** YOUR CODE HERE ***"
+    cur=n%10
+    n=n//10
+    next=n%10
+    if n==0:
+        return 0
+    return abs(cur-next)+digit_distance(n)
 
 
 def interleaved_sum(n, odd_func, even_func):
@@ -72,6 +83,13 @@ def interleaved_sum(n, odd_func, even_func):
     True
     """
     "*** YOUR CODE HERE ***"
+    if n==0:
+        return 0
+    elif n%2==0:
+        return even_func(n)+interleaved_sum(n-1,odd_func,even_func)
+    else:
+        return odd_func(n)+interleaved_sum(n-1,odd_func,even_func)
+
 
 
 def next_larger_coin(coin):
@@ -126,6 +144,8 @@ def count_coins(total):
     True
     """
     "*** YOUR CODE HERE ***"
+    '基本情况'
+
 
 
 def print_move(origin, destination):
